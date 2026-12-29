@@ -28,13 +28,37 @@ There will be two kinds of weapons: melee weapons and fire weapons. Both of them
 ### Vehicle
 The vehicle mode will be available at certain moment of the game (read GameStory file). It will be possible to move through the map in vehicle mode, but not to fight. It won’t have any weapons.
 
+The objective is to explain how the ability of transforming actually works through the mechanic itself. Each main character or boss in the game will have an alternative mode and their own movement sets.
+
 ### Progress
+Progress in this game will be marked by main bosses. As it is common in soulslike games, a boss or a very strong enemy is the way to measure progress. Initially, the idea is to have between 5 and 7 main story bosses, and then some more optional enemies.
+
+However, it would be nice to have some secondary story lines to complete and give this new Transformers Universe the setting I'm looking forward to achieve. Some ideas that come to mind are: trying to learn to control dark energon and understand Unicron's presence; try to reanimate Cybertron's core; secondary characters (from both sides) who can be interesting to have as a sidequest.
+
 ### Interaction
+Some characters through the map will have dialogs or possible interactions either for the player to understand certain parts of lore, or to have hints of how to continue to a specific area (secret rooms, special objects...).
+
+Additionally, some areas will only be accessible using certain objects or skills that the player must have achieved or discovered before. 
 
 ## World, Story & Content
-### Main story
 ### Characters
+Player: the character is a slave at the Decepticon mines, who one day decides to rebel and start fighting against anyone who stants in his way to give Cybertronians true freedom
+
+Optimus Prime: not in the game but mentioned
+
+The rest of characters will be written once they are developed in the GameStory file.
+
 ### Enemies
+Arachnid, Queen of the Red Moon:
+
+Shockwave, The Cruel:
+
+Soundwave, The Quiet:
+
+Starscream, The False King:
+
+Megatron, King of Dark Energon:
+
 ### Planets, cities, spaces...
 
 ## Artistic & Sound Direction
