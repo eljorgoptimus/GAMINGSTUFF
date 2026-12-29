@@ -60,6 +60,7 @@ Starscream, The False King:
 Megatron, King of Dark Energon:
 
 ### Planets, cities, spaces...
+Once the story is built, this space will be filled.
 
 ## Artistic & Sound Direction
 ### Visuals
@@ -72,7 +73,13 @@ Megatron, King of Dark Energon:
 
 ## Tecnical Direction
 ### Engine
+Main objective is to use Godot Engine to join everything.
+
 ### Programming Language
+C# language will be used
+
 ### 3D Modeling
+Blender will be the engine to create every scenario and character
+
 ### Control of versions
-	
+Github :D	
