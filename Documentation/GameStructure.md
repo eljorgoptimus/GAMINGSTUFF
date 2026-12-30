@@ -1,5 +1,5 @@
 # TF BASED GAME
-# 29/12/2026
+# 29/12/2026 - 30/12/2026
 
 ## Game´s General View
 	
@@ -59,7 +59,14 @@ Starscream, The False King:
 
 Megatron, King of Dark Energon:
 
+**Darkhall, The Punished:** First boss, in the game who will give the player the ability to transform. *Story*: Darkhall was one of the most prominent soldiers on Megatron’s side. One day, following the defeat of Optimus Prime, the Decepticon court debated what to do with the remaining Autobots. Megatron and his most loyal followers proposed subjecting them to slavery and torture until the end of time. Darkhall objected, arguing that while the Autobots did not deserve a prosperous future, he also did not believe the new regime should be built solely upon violence and hatred. Enraged, Megatron shot his soldier and ordered that he be taken to the deepest reaches of the mines of Kaon—condemning him to remain there, trapped in an eternal search for Energon.
+
 ### Planets, cities, spaces...
+Mines of Kaon:
+
+**Nullforge:** An ancient city where the finest weapons ever to exist on Cybertron were forged. During the war, the Decepticons took control of this location, until the Autobots—in an attempt to weaken their enemy—attacked the forge, rendering it completely unusable and leaving behind a trail of Energon stains from the soldiers who once fought there. Now, only Decepticon soldiers patrol the streets.
+
+
 Once the story is built, this space will be filled.
 
 ## Artistic & Sound Direction

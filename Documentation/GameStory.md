@@ -13,6 +13,24 @@ A new kingdom arose, dominated by force, violence, and rage. It was a dead world
 Years would pass, until an Autobot gathered enough strength to rise up against the regime once more.
 
 # ACTUAL GAME
+Years after the death of Prime, an enslaved Autobot finally rises up against his oppressors. 
+
+On an otherwise ordinary day in the mines, the PLAYER was exploring the depths of Cybertron in search of Energon. Suddenly, a glimmer of hope emerged: he realized that he and the guard were alone. Seizing the moment, he fought back to finally secure his freedom. He fought with fury, wrenching the weapon from the guard’s grasp and firing it. As the Decepticon fell at his feet, he took the key the guard had been carrying and used it to unlock his shackles.
+
+However, in order to transform and move much faster, one needs a T-cog—a component that was stripped from all the remaining Autobots. This sets the stage for a search for a former Decepticon soldier who, after disagreeing with Megatron regarding what to do with the surviving Autobots, was punished by being condemned to the mines for eternity. His original name faded away along with his sentence, and he came to be known as ***Darkhall***. It is said that he died long ago, so the PLAYER will investigate whether this is true and attempt to obtain his T-cog.
+
+*Player will have the option to explore the mines, which do connect with the planet's core.*
+
+After an exhaustive search, PLAYER finally arrives at the very spot where Darkhall is located. Darkhall lies on the ground as dark energon begins to infect his body; fortunately, his core remains completely unaffected, so PLAYER approaches to rip out his T-cog. The moment PLAYER stoops down, Darkhall raises his arm in a fit of rage. He explains that while PLAYER wasn't the first Autobot to break free, no one else had ever managed to escape Darkhall’s insatiable thirst for energon.
+
+*Boss fight starts*
+
+After a hard-fought battle, Darkhall is defeated. Kneeling before PLAYER, he begs for his life in exchange for his T-cog. *PLAYER will be able to choose between killing him or letting him live*
+
+PLAYER inserts the T-cog into his chest, restoring his strength and size to that of an average Cybertronian. Thus, for the first time in years, he transforms and begins to roll along until he finds a way out of the mines.Finally, he finds an exit that leads to Nullforge—an ancient site where the finest weapons in all of Cybertron were once forged. Now, there isn’t a soul to be found, save for Decepticon soldiers and the living dead, infected by dark energon.
+
+*Player will have the option to explore the place, which is full of melee weapons, enemies and a boss fight*
+
 
 # DARK ENERGON LORE
 Before the existence of life in the universe, two entities maintained the balance of reality: Primus—who represents divine, all-encompassing knowledge, honor, and goodness—and Unicron, the god of chaos and destruction. To safeguard reality, Primus sacrificed his robot form, transforming into Cybertron to protect his core; in the process, he created the 13 Original Primes, who were tasked with defeating Unicron. However, Unicron is indestructible, as he is a multiversal being. While his physical form can be vanquished, he continues to manifest in one way or another—in this universe, as "dark energon." It is said to be Unicron’s blood, possessing the power to reanimate the dead and infect everything it touches. Only one who is completely consumed by rage and violence could ever wield such power.
