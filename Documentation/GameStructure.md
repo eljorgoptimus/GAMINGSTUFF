@@ -26,7 +26,7 @@ Third person camera, which depends on which hand the player is using the weapon 
 There will be two kinds of weapons: melee weapons and fire weapons. Both of them will have different variants through the game that the player must find if he/she wants to use them. Depending on the variant, each weapon will have a value of damage caused, and very few of them wwill have a special movement or mechanic.
 
 ### Vehicle
-The vehicle mode will be available at certain moment of the game (read GameStory file). It will be possible to move through the map in vehicle mode, but not to fight. It won’t have any weapons.
+The vehicle mode will be available at certain moment of the game [Game Story](GameStory.md). It will be possible to move through the map in vehicle mode, but not to fight. It won’t have any weapons.
 
 The objective is to explain how the ability of transforming actually works through the mechanic itself. Each main character or boss in the game will have an alternative mode and their own movement sets.
 
@@ -46,7 +46,7 @@ Player: the character is a slave at the Decepticon mines, who one day decides to
 
 Optimus Prime: not in the game but mentioned
 
-The rest of characters will be written once they are developed in the GameStory file.
+The rest of characters will be written once they are developed in the GameStory file. [Game Story](GameStory.md)
 
 ### Enemies
 Arachnid, Queen of the Red Moon:
@@ -64,6 +64,8 @@ Once the story is built, this space will be filled.
 
 ## Artistic & Sound Direction
 ### Visuals
+See [Game References](/images/GameReferenceArt.md)
+
 ### 3D Models
 ### Animation
 ### Ilumination and Effects
