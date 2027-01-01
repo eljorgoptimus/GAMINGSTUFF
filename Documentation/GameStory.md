@@ -31,6 +31,23 @@ PLAYER inserts the T-cog into his chest, restoring his strength and size to that
 
 *Player will have the option to explore the place, which is full of melee weapons, enemies and a boss fight*
 
+The exploration leads him to an ancient device: a space bridge. As the name suggests, it allows for travel across the stars. Finding no other way to return to Kaon, PLAYER decides to activate the bridge, without knowing where it might lead.
+
+PLAYER passes through the portal and suddenly finds himself/herself on the Dark Moon. Legend has it that an ancient Decepticon became so consumed by her thirst for dark energon that the substance eventually took absolute control of both her body and her troops. Her name was Arachnid, and she led the Insecticons. Now, they all lie scattered on the ground, consumed by the substance. Suddenly, Cybertron’s second moon—the Blood Moon—becomes visible, causing all the corpses to reawaken. Atop a hill stands Arachnid—a horrific and terrifying sight, her face completely shattered and her body entirely corrupted by dark energon.
+
+As soon as it spots the PLAYER, it fires a web at them—composed of dark energon rather than the synthetic material used originally—which pins them to the ground. They struggle, but to no avail. The giant spider draws near, explaining in a deep yet strangely pleasant voice: "You will join us. You will belong to the family, and one day, we shall devour everything in our path." PLAYER manages to break free.
+
+*Boss fight starts*
+
+PLAYER manages to defeat Arachnid. But what he doesn’t know is that she possesses an even greater power. Lying on the ground, Arachnid gazes up at the blood moon, opens her chest, and begins to absorb power—growing much larger, stronger, and more horrific. Some of her own troops begin to be torn apart, their remains drawn in to strengthen their queen. Now back on her feet, Arachnid intends to devour PLAYER.
+
+*2nd Fase Boss fight starts*
+
+Finally, the powerful queen falls before PLAYER, causing all the Insecticons to fall simultaneously and opening a bridge that leads to Kaon.
+
+*PLAYER passes through the portal and finds himself in an alleyway, inside the capital.*
+
+He emerges from the alley and finds himself in a dark city, filled with Decepticon soldiers patrolling the streets, where the only illumination comes from the purple lights on the buildings.
 
 # DARK ENERGON LORE
 Before the existence of life in the universe, two entities maintained the balance of reality: Primus—who represents divine, all-encompassing knowledge, honor, and goodness—and Unicron, the god of chaos and destruction. To safeguard reality, Primus sacrificed his robot form, transforming into Cybertron to protect his core; in the process, he created the 13 Original Primes, who were tasked with defeating Unicron. However, Unicron is indestructible, as he is a multiversal being. While his physical form can be vanquished, he continues to manifest in one way or another—in this universe, as "dark energon." It is said to be Unicron’s blood, possessing the power to reanimate the dead and infect everything it touches. Only one who is completely consumed by rage and violence could ever wield such power.
